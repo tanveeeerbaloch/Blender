@@ -1,5 +1,5 @@
 {
-  "image": https://microsoft.com
+  "image": " https://microsoft.com /devcontainers/universal:2",
   "features": {
     "ghcr.io/devcontainers/features/desktop-lite:1": {}
   },
