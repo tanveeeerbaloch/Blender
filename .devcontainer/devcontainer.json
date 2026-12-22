@@ -1,13 +1,12 @@
 {
-  "image": " https://microsoft.com /devcontainers/universal:2",
+  "image": "ubuntu:22.04",
   "features": {
     "ghcr.io/devcontainers/features/desktop-lite:1": {}
   },
-  "forwardPorts": [6080],
+  "forwardPorts":,
   "portsAttributes": {
     "6080": {
       "label": "desktop"
     }
   }
 }
-
